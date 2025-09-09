@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Joke Generator</title>
+  <style>
+    body {
+      background: #f4f4f4;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    #joke {
+      font-size: 20px;
+      margin: 20px 0;
+      color: #555;
+      min-height: 60px;
+    }
+    button {
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h1>😂 Random Joke Generator 😂</h1>
+  <div id="joke">Click the button to see a joke!</div>
+  <button onclick="generateJoke()">Tell me a joke</button>
+
+  <script>
+    const jokes = [
+      "Why don’t skeletons ever go trick or treating? Because they have no body to go with.",
+      "Why did the scarecrow win an award? Because he was outstanding in his field!",
+      "I told my computer I needed a break, and it said: 'No problem, I’ll go to sleep.'",
+      "Why can’t your nose be 12 inches long? Because then it would be a foot!",
+      "Parallel lines have so much in common… it’s a shame they’ll never meet."
+    ];
+
+    function generateJoke() {
+      const randomIndex = Math.floor(Math.random() * jokes.length);
+      document.getElementById("joke").innerText = jokes[randomIndex];
+    }
+  </script>
+</body>
+</html>
